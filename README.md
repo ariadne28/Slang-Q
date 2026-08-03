@@ -1,5 +1,8 @@
 # Slang-Q
 
+[![Paper](https://img.shields.io/badge/📄_Paper-CLiC--it_2026-b31b1b)](PAPER_URL)
+[![License: CC BY 4.0](https://img.shields.io/badge/📜_License-CC_BY_4.0-d4af00)](LICENSE)
+
 Slang-Q is a manually curated resource for evaluating language models on their understanding of queer slang in English user-generated content.
 
 This repository accompanies the paper by Arianna Denitto and Beatrice Savoldi, **Do Language Models Know Their Slang? Queer Slang Understanding in User-Generated Content.**, CLiC-it 2026.
@@ -237,8 +240,22 @@ The automatic extraction produced 3,184 candidate sentences. After filtering, 1,
 
 ## Ethical Considerations
 
-Slang-Q contains language related to queer identities and community-specific expression. The source data was manually reviewed to exclude examples judged unrelated, hostile, harmful, or vulgar.
+Slang-Q contains language related to queer identities and community-specific expression. The source data was manually reviewed to exclude examples judged unrelated, harmful, or vulgar.
 
 Reclaimed terms were retained only when sentence structure and tone clearly indicated neutral or positive in-group usage.
 
 The released resource should not be treated as a definitive or exhaustive account of queer language. Definitions and labels reflect the resources and community-oriented archives consulted during dataset construction and represent a snapshot as of 2026. Queer slang is dynamic, culturally situated, and subject to ongoing debate within the communities that use it.
+
+## Citation Information
+
+If you use Slang-Q, please cite the accompanying CLiC-it 2026 paper:
+
+```bibtex
+
+```
+
+## License
+
+Slang-Q is released under the [Creative Commons Attribution 4.0 International License](LICENSE).
+
+The license applies to the authors' original taxonomy, annotations, prompts, evaluation materials, and organization of the resource. The user-generated content included in the dataset was derived from previously released data, and rights in third-party material remain with their respective rights holders.
