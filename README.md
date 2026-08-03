@@ -196,7 +196,7 @@ See `evaluation/README.md` for further details.
 
 ## Source Data
 
-The user-generated examples were derived from the January and February 2024 Urban Dictionary data releases made available through the [SLANG benchmark and the FocusOnSlang-Toolbox repository by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox). Link to paper[(https://aclanthology.org/2024.emnlp-main.698/)]
+The user-generated examples were derived from the January and February 2024 Urban Dictionary data releases made available through the [SLANG benchmark and the FocusOnSlang-Toolbox repository by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox) [Link to paper](https://aclanthology.org/2024.emnlp-main.698/)
 
 The source corpus contained 185,795 merged and deduplicated entries. The Slang-Q construction pipeline involved:
 
