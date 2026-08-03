@@ -213,5 +213,3 @@ If you use Slang-Q, please cite the accompanying CLiC-it 2026 paper:
 ## License
 
 Slang-Q is released under the [Creative Commons Attribution 4.0 International License](LICENSE).
-
-The license applies to the authors' original taxonomy, annotations, prompts, evaluation materials, and organization of the resource. The user-generated content included in the dataset was derived from previously released data, and rights in third-party material remain with their respective rights holders.
