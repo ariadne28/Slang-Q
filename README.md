@@ -88,8 +88,6 @@ The public release contains only the retained examples. Discarded candidate sent
 
 #### Fields
 
-#### Fields
-
 | Field | Description |
 |---|---|
 | `contributor` | Username of the Urban Dictionary contributor associated with the original entry. |
