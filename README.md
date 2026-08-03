@@ -45,7 +45,26 @@ Slang-Q/
 │   └── terms_informed.txt
 ├── LICENSE
 └── README.md
-```text
+```
+## How to use this repository
+
+The files in this repository can be combined to reproduce the main stages of the experiments.
+
+For definition generation:
+
+- use `inputs/terms_only.csv` with `prompts/terms_base.txt` or `prompts/terms_informed.txt` for the two term-only conditions;
+- use `inputs/terms_context.csv` with `prompts/context_base.txt` or `prompts/context_informed.txt` for the two context conditions;
+- include the corresponding one-shot exemplar from `prompts/shots/`.
+
+The resulting generations can be compared with the original outputs stored in `model-outputs/`, which are organized by model and prompting condition.
+
+For automatic evaluation, use the model outputs and the three reference definitions reported in `evaluation/metrics_scores.csv`. This file also contains the row-level ROUGE-L and BERTScore values used in the paper.
+
+For the manual analysis, refer to `evaluation/manual_evaluation.csv` and to the accompanying `evaluation/README.md`.
+
+To generate the alternative definitions used as additional references, use `prompts/alternative_definitions.txt` together with the taxonomy definitions in `data/slangq_taxonomy.tsv`.
+
+To generate sentence perturbations for the Data Contamination Quiz, use `prompts/perturbations.txt`. The corresponding one-shot exemplar is available in `prompts/shots/perturbations.tsv`.
 
 ## Dataset Components
 
@@ -90,22 +109,24 @@ The inventory was constructed independently of the source corpus. Consequently, 
 
 `data/slangq_sentences.csv` contains the 1,024 unique user-generated sentences retained after manual filtering.
 
-The examples were derived from Urban Dictionary data previously released as part of the SLANG benchmark by Mei et al. The original source corpus was filtered for semantic relevance and harmful or vulgar content.
+The examples were derived from Urban Dictionary data previously released as part of the [SLANG benchmark by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox). The original source corpus was filtered for semantic relevance and harmful or vulgar content.
 
 The public release contains only the retained examples. Discarded candidate sentences and intermediate filtering labels are not included.
 
 #### Fields
 
+#### Fields
+
 | Field | Description |
 |---|---|
-| `sentence_id` | Unique identifier for the source sentence. |
-| `example` | User-generated sentence containing one or more matched terms. |
-| `matched_terms` | Queer-related term or terms detected in the sentence. Multiple values are separated by semicolons. |
-| `category` | Category or categories associated with the matched term. |
-| `subcategory` | Optional subcategory or subcategories. |
-| `definition` | Reference definition associated with the matched term. |
-
-Please update this table if the actual column names in `slangq_sentences.csv` differ.
+| `contributor` | Username of the Urban Dictionary contributor associated with the original entry. |
+| `date` | Date on which the original Urban Dictionary entry was submitted. |
+| `downvotes` | Number of downvotes received by the original entry. |
+| `example` | User-generated example sentence containing the matched term. |
+| `meaning` | Original Urban Dictionary meaning associated with the entry. |
+| `upvotes` | Number of upvotes received by the original entry. |
+| `word` | Headword of the original Urban Dictionary entry. |
+| `matched_terms` | Queer-related term or terms matched during extraction. Multiple values are separated by semicolons. |
 
 ## Experimental Inputs
 
@@ -175,9 +196,8 @@ The `evaluation/` directory contains automatic and manual evaluation data.
 
 Each generated definition was evaluated against three references:
 
-1. the original human-authored taxonomy definition;
-2. a manually validated shorter alternative definition;
-3. a second manually validated, more concise alternative definition.
+> the original human-authored taxonomy definition;
+> two manually validated shorter alternative definitions generated with GPT-5.5;
 
 ROUGE-L and BERTScore were computed independently against each reference, and the final score was obtained by averaging across the three references.
 
@@ -188,10 +208,8 @@ For aggregate results, scores were first averaged across all sentences associate
 `evaluation/manual_evaluation.csv` contains manual annotations for 200 outputs:
 
 - 50 term–sentence pairs;
-- two models;
-- two prompting conditions.
-
-The models are Claude Sonnet 4.6 and Llama 4 Scout. The evaluated conditions are the Term baseline and the slang-informed Context condition.
+- two models (Claude Sonnet 4.6 and Llama 4 Scout);
+- two prompting conditions (Term baseline and the slang-informed Context).
 
 Each output is labeled as:
 
@@ -199,15 +217,13 @@ Each output is labeled as:
 - `Partially correct`: the relevant slang or queer sense is identified, but a central component is omitted or distorted;
 - `Incorrect`: the model selects an unrelated sense, hallucinates a meaning, or fails to define the term.
 
-Additional notes document phenomena such as wrong-sense selection, hallucination, overgeneralization, excessive reliance on context, missing sociocultural information, and potentially harmful framing.
+Additional notes document phenomena such as wrong-sense selection, hallucination, overgeneralization, excessive reliance on context, or missing sociocultural information. Empty note cells indicate that no additional comment was assigned.
 
-Empty note cells indicate that no additional comment was assigned.
-
-See `evaluation/README.md` for further details and a post-submission annotation correction.
+See `evaluation/README.md` for further details.
 
 ## Source Data
 
-The user-generated examples were derived from the January and February 2024 Urban Dictionary data releases made available through the SLANG benchmark and the FocusOnSlang-Toolbox repository by Mei et al.
+The user-generated examples were derived from the January and February 2024 Urban Dictionary data releases made available through the [SLANG benchmark and the FocusOnSlang-Toolbox repository by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox). Link to paper[(https://aclanthology.org/2024.emnlp-main.698/)]
 
 The source corpus contained 185,795 merged and deduplicated entries. The Slang-Q construction pipeline involved:
 
