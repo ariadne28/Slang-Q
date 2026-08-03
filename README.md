@@ -3,9 +3,9 @@
 [![Paper](https://img.shields.io/badge/📄_Paper-CLiC--it_2026-b31b1b)](PAPER_URL)
 [![License: CC BY 4.0](https://img.shields.io/badge/📜_License-CC_BY_4.0-d4af00)](LICENSE)
 
-Slang-Q is a manually curated resource for evaluating language models on their understanding of queer slang in English user-generated content.
+**Slang-Q** is a manually curated resource for evaluating language models on their understanding of queer slang in English user-generated content.
 
-This repository accompanies the paper by Arianna Denitto and Beatrice Savoldi, **Do Language Models Know Their Slang? Queer Slang Understanding in User-Generated Content.**, CLiC-it 2026.
+This repository accompanies the paper by Arianna Denitto and Beatrice Savoldi, **Do Language Models Know Their Slang? Queer Slang Understanding in User-Generated Content**, CLiC-it 2026.
 
 Slang-Q contains:
 
