@@ -194,20 +194,6 @@ Additional notes document phenomena such as wrong-sense selection, hallucination
 
 See `evaluation/README.md` for further details.
 
-## Source Data
-
-The user-generated examples were derived from the January and February 2024 Urban Dictionary data releases made available through the [SLANG benchmark and the FocusOnSlang-Toolbox repository by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox) [Link to paper](https://aclanthology.org/2024.emnlp-main.698/)
-
-The source corpus contained 185,795 merged and deduplicated entries. The Slang-Q construction pipeline involved:
-
-1. compiling an inventory of 118 queer-related terms;
-2. extracting candidate sentences through string matching;
-3. manually filtering examples for semantic relevance;
-4. excluding harmful or vulgar contexts;
-5. associating retained examples with taxonomy labels and reference definitions.
-
-The automatic extraction produced 3,184 candidate sentences. After filtering, 1,024 unique sentences were retained.
-
 ## Ethical Considerations
 
 Slang-Q contains language related to queer identities and community-specific expression. The source data was manually reviewed to exclude examples judged unrelated, harmful, or vulgar.
