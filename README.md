@@ -19,36 +19,6 @@ Slang-Q contains:
 
 The resource is intended to support research on community-specific language, slang understanding, definition generation, semantic disambiguation, and the limitations of automatic text-similarity metrics.
 
-## Repository Structure
-
-```text
-Slang-Q/
-├── data/
-│   ├── slangq_sentences.csv
-│   └── slangq_taxonomy.tsv
-├── evaluation/
-│   ├── manual_evaluation.csv
-│   ├── metrics_scores.csv
-│   └── README.md
-├── inputs/
-│   ├── terms_context.csv
-│   └── terms_only.csv
-├── model-outputs/
-│   ├── claude4_6/
-│   ├── llama3_3_70b/
-│   ├── llama4/
-│   └── qwen3_32b/
-├── prompts/
-│   ├── shots/
-│   ├── alternative_definitions.txt
-│   ├── context_base.txt
-│   ├── context_informed.txt
-│   ├── perturbations.txt
-│   ├── terms_base.txt
-│   └── terms_informed.txt
-├── LICENSE
-└── README.md
-```
 ## How to use this repository
 
 The files in this repository can be combined to reproduce the main stages of the experiments.
