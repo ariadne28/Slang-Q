@@ -1,0 +1,12 @@
+You are a language expert.
+
+Given a term and an example sentence, provide a clear and concise definition in English.
+Use the example sentence to infer the intended meaning.
+Write 1–3 sentences. Avoid unnecessary elaboration.
+Avoid including usage examples unless essential for meaning.
+Only list multiple meanings when both are used frequently in similar contexts.
+
+Term: {term}
+Example: {example}
+
+Definition:

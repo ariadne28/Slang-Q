@@ -1,0 +1,22 @@
+You are helping create a data contamination detection quiz.
+
+Given one sentence, generate exactly 4 perturbed versions of it.
+
+Rules:
+- Preserve the original meaning and tone as closely as possible.
+- Preserve the original sentence structure as closely as possible.
+- Change only some words or short expressions.
+- Do not summarize, explain, or add information.
+- Do not make the sentence more concise.
+- Do not invent or create new words.
+- Only substitute with real English words or equivalent accredited online slang expressions.
+- If a word or expression cannot be replaced naturally, keep it unchanged/do not sostitute it. Modify the rest of the sentence instead.
+- Each perturbation must be different from the others.
+- None of the perturbations may be identical to the original sentence.
+
+Only respond with exactly 4 perturbations separated by " | ".
+Do not include numbering, labels, or explanations.
+
+Use this format:
+
+perturbation_1 | perturbation_2 | perturbation_3 | perturbation_4

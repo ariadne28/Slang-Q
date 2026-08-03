@@ -1,0 +1,114 @@
+row_id,term,run,condition,model,model_output,error
+ace,ace,1,terms,qwen/qwen3-32b,"Term: ace  
+Definition: A person who excels in a particular skill or field; a highly skilled or accomplished individual. It can also refer to the highest card in a suit in card games.",
+acearo,acearo,1,terms,qwen/qwen3-32b,"Definition: A type of Spanish wine made in the Extremadura region, typically a sweet, dark red dessert wine.",
+afab,afab,1,terms,qwen/qwen3-32b,"Term: AFAB  
+Definition: Abbreviation for ""assigned female at birth,"" used to describe a person's sex designation given at birth based on physical characteristics.",
+ally,ally,1,terms,qwen/qwen3-32b,"Definition: A person or group that cooperates with another for a common purpose, especially in political, military, or business contexts.",
+aro,aro,1,terms,qwen/qwen3-32b,"Definition: A term used in the aromantic spectrum to describe someone who does not experience romantic attraction. It is often used as an umbrella term that can include identities such as aromantic, demiromantic, and others.",
+aroace,aroace,1,terms,qwen/qwen3-32b,"Aroace, short for aromantic asexual, refers to a person who does not experience romantic attraction or sexual attraction.",
+ate,ate,1,terms,qwen/qwen3-32b,"ate: The past tense of ""eat,"" meaning to consume food.",
+bae,bae,1,terms,qwen/qwen3-32b,"Definition: A term of endearment, often used to refer to a romantic partner or someone close. It can also be used playfully or casually among friends.",
+bear,bear,1,terms,qwen/qwen3-32b,"Term: bear  
+Definition: To carry or hold up a weight or burden; to endure or tolerate something unpleasant; a large, heavy mammal found in various parts of the world.",
+beard,beard,1,terms,qwen/qwen3-32b,"Term: beard  
+Definition: The growth of facial hair on a man’s chin and cheeks; the act of growing or maintaining such hair.",
+bestea,bestea,1,terms,qwen/qwen3-32b,"Term: bestia  
+Definition: A Spanish word meaning ""tea"", commonly used in Spanish-speaking countries to refer to varieties of brewed tea, such as ""bestia de manzanilla"" (chamomile tea).",
+bi,bi,1,terms,qwen/qwen3-32b,"Term: bi  
+Definition: Relating to or characterized by two parts, elements, or directions; also used informally to describe a person who is romantically or sexually attracted to more than one gender.",
+bi panic,bi panic,1,terms,qwen/qwen3-32b,"Term: bi panic  
+Definition: A strong emotional reaction, often involving anxiety or fear, experienced when someone realizes they might be bisexual or is confronted with the possibility of bisexuality in themselves or others.",
+biromantic,biromantic,1,terms,qwen/qwen3-32b,"Attracted to two genders romantically; describes someone who is capable of romantic feelings toward people of two, but not necessarily all, genders.",
+butch,butch,1,terms,qwen/qwen3-32b,"Term: butch  
+Definition: A term used to describe a lesbian who presents in a masculine or gender-nonconforming way; can also refer to someone who exhibits rough or unrefined behavior.",
+camp,camp,1,terms,qwen/qwen3-32b,"1. A temporary shelter or settlement, often in the wilderness or for outdoor activities.  
+2. A style or type of exaggerated, theatrical, or flamboyant expression, often associated with humor or irony.  
+3. A group of people with a shared interest or identity, such as a political or cultural camp.",
+cis,cis,1,terms,qwen/qwen3-32b,Cis refers to a person whose gender identity aligns with the sex they were assigned at birth. It is often used in discussions about gender and transgender experiences.,
+cishet,cishet,1,terms,qwen/qwen3-32b,"Cishet is a term combining ""cisgender"" and ""heterosexual,"" used to describe someone whose gender identity aligns with their sex assigned at birth and who is attracted to people of the opposite gender.",
+closet,closet,1,terms,qwen/qwen3-32b,"A closet is a small room or compartment used for storing clothing or other items. It can also refer to a cabinet or cupboard with a door. In informal or figurative use, ""closet"" can describe someone hiding a personal aspect of their identity, such as being ""in the closet"" about their sexuality.",
+closeted,closeted,1,terms,qwen/qwen3-32b,"Term: closeted  
+Definition: Refers to someone who conceals their sexual orientation or gender identity from others; often used in the context of LGBTQ+ individuals who have not openly admitted their identity.",
+coming out,coming out,1,terms,qwen/qwen3-32b,"The term ""coming out"" refers to the process by which a person reveals their sexual orientation or gender identity to others. It can also mean the public introduction or release of a book, film, product, or other media.",
+devour,devour,1,terms,qwen/qwen3-32b,Definition: To eat hungrily or voraciously; to consume something with great intensity or enthusiasm.,
+diva,diva,1,terms,qwen/qwen3-32b,"Term: diva  
+Definition: A woman, especially in music, theater, or entertainment, who is renowned for their talent and often for their strong personality or dramatic behavior.",
+drag,drag,1,terms,qwen/qwen3-32b,Definition: To move something with difficulty along a surface; to proceed slowly; to make someone do something unwillingly.,
+dyke,dyke,1,terms,qwen/qwen3-32b,"Term: dyke  
+Definition: A long, artificial barrier built to prevent flooding, typically along the edge of a river or coastline; also, a slang term for a lesbian, especially within the LGBTQ+ community.",
+enbian,enbian,1,terms,qwen/qwen3-32b,"Definition: Not a recognized English word; may be a typo or a word from another language, and does not have a standard definition in English.",
+enby,enby,1,terms,qwen/qwen3-32b,Definition: Short for nonbinary; a term used to describe a gender identity that is not exclusively male or female.,
+fag,fag,1,terms,qwen/qwen3-32b,"Term: fag  
+Definition: A cigarette; a person who is disliked or looked down upon; a term once used to describe a student or servant in a school or household (now obsolete or archaic).",
+femme,femme,1,terms,qwen/qwen3-32b,"Term: femme  
+Definition: A term in queer communities referring to a lesbian or bisexual woman who presents in a feminine manner; also used more broadly in some contexts to describe any woman who embraces feminine expression, regardless of sexual orientation.",
+fluid,fluid,1,terms,qwen/qwen3-32b,"Fluid: 1. A substance that flows and takes the shape of its container, such as a liquid or gas. 2. Capable of changing or adapting easily.",
+friend of dorothy,friend of dorothy,1,terms,qwen/qwen3-32b,"Definition: A slang term referring to a gay man, originating from a reference to the character Dorothy in *The Wizard of Oz*; it is often used in coded or understated ways to describe same-sex attraction.",
+fruity,fruity,1,terms,qwen/qwen3-32b,"Definition: Having the taste or aroma of fruit; containing or flavored with fruit. In slang, it can also describe something considered effeminate or queer, though this usage is often derogatory and outdated.",
+gatekeeping,gatekeeping,1,terms,qwen/qwen3-32b,"The act of controlling access to a group, resource, or opportunity, often by setting standards or criteria; commonly used in contexts like social communities, professions, or online spaces.",
+gaydar,gaydar,1,terms,qwen/qwen3-32b,"Definition: The ability to sense or determine whether someone is gay, often based on subtle cues or behavior.",
+genderfluid,genderfluid,1,terms,qwen/qwen3-32b,"Definition: A gender identity that can change over time, either occasionally or frequently, and may not be strictly tied to the sex assigned at birth. It involves a fluid experience of gender that can include multiple or shifting expressions.",
+genderqueer,genderqueer,1,terms,qwen/qwen3-32b,"Definition: A term used to describe a gender identity that does not fit within the traditional binary of male and female; it may involve identifying with a mix of genders, no gender, or a gender that is beyond or between the binary categories.",
+girlboss,girlboss,1,terms,qwen/qwen3-32b,"Definition: A self-confident, ambitious woman who is in a position of authority or success, often in a business or professional context. The term can be used both seriously and humorously.",
+glow up,glow up,1,terms,qwen/qwen3-32b,"Glow up refers to a significant transformation, typically in appearance, that is perceived as positive and attractive. It often implies a boost in confidence, style, or overall appeal. The term is commonly used in contemporary informal contexts.",
+goat,goat,1,terms,qwen/qwen3-32b,"Term: goat  
+Definition: A domesticated hoofed mammal raised for milk, meat, and fiber; may also refer to wild species of the same family. In some contexts, ""goat"" is used informally to describe someone who behaves in a foolish or clumsy manner.",
+gurl,gurl,1,terms,qwen/qwen3-32b,"Term: gurl  
+Definition: A casual or slang variation of ""girl,"" often used in informal speech or writing, particularly in digital communication. It may express familiarity, playfulness, or a youthful tone.",
+henny,henny,1,terms,qwen/qwen3-32b,"Term: henny  
+Definition: Slang term for hen (a female chicken), often used informally or humorously. It can also be used in a derogatory manner to refer to a homosexual man, though this usage is offensive and should be avoided.",
+homo,homo,1,terms,qwen/qwen3-32b,"Term: homo  
+Definition: A colloquial or informal term (often considered offensive) used to refer to a homosexual man. In scientific contexts, ""homo-"" is a prefix meaning ""same,"" as in ""homosexual"" or ""homonym.""",
+kween,kween,1,terms,qwen/qwen3-32b,"Term: kween  
+Definition: A variant of ""queen,"" often used informally or in slang to refer to a woman or girl, particularly in a stylish, confident, or dominant manner. It can also be used affectionately or humorously among friends.",
+lesbo,lesbo,1,terms,qwen/qwen3-32b,"Term: lesbo  
+Definition: A slang term used to refer to a lesbian; may be considered informal or offensive depending on context and usage.",
+lesbotorium,lesbotorium,1,terms,qwen/qwen3-32b,Definition: A lesbotorium is a lesbian-oriented brothel or a place where sexual services are provided specifically for women by other women.,
+lipstick lesbian,lipstick lesbian,1,terms,qwen/qwen3-32b,"Definition: A lesbian who typically presents herself in a feminine, often conventionally attractive manner; the term is sometimes used to describe women who express their femininity through fashion and appearance. It may be used both self-identifying and reductively by others.",
+m2f,m2f,1,terms,qwen/qwen3-32b,"Term: m2f  
+Definition: An abbreviation meaning ""male to female,"" commonly used to describe a transgender woman or someone who transitions or presents as female.",
+malewife,malewife,1,terms,qwen/qwen3-32b,"Definition: A term used to describe a man in a relationship who takes on the traditional roles typically associated with a wife, such as managing domestic duties, while his female partner takes on the role associated with a husband. It is often used in the context of role reversal or gender-swapped dynamics within a relationship.",
+masc,masc,1,terms,qwen/qwen3-32b,"Masc is short for ""masculine,"" and is used to describe characteristics or presentation typically associated with masculinity. It can refer to appearance, behavior, or identity in a broad cultural or gender context.",
+mx,mx,1,terms,qwen/qwen3-32b,"Term: mx  
+Definition: A gender-neutral honorific used in place of ""Mr."" or ""Ms."" to avoid assuming someone's gender. It is commonly used in formal or professional contexts.",
+no homo,no homo,1,terms,qwen/qwen3-32b,"Term: no homo  
+Definition: A phrase used, often in informal speech, to clarify that a comment containing suggestive or gay-related implications is not meant to imply homosexuality, typically to disavow any perceived sexual orientation.",
+polyamorous,polyamorous,1,terms,qwen/qwen3-32b,"Term: polyamorous  
+Definition: Referring to the practice or desire to be romantically or sexually involved with more than one person at a time, with the knowledge and consent of all parties involved.",
+polyamory,polyamory,1,terms,qwen/qwen3-32b,"Polyamory refers to the practice of engaging in multiple romantic or emotional relationships with the knowledge and consent of all parties involved. It is based on principles of honesty, communication, and mutual respect.",
+polycule,polycule,1,terms,qwen/qwen3-32b,"A polycule is a term used in polyamorous communities to describe the visual representation of a group of people and their relationships with one another, often depicted as a diagram or cluster.",
+queer,queer,1,terms,qwen/qwen3-32b,"Term: queer  
+Definition: Used as a term for people who do not identify as heterosexual or cisgender; it can describe sexual orientation, gender identity, or both. It is also used more broadly to refer to anything perceived as unusual or outside societal norms.",
+sashay,sashay,1,terms,qwen/qwen3-32b,"To walk or move in a stylish, confident, or swaggering manner.",
+shade,shade,1,terms,qwen/qwen3-32b,"Term: shade  
+Definition: A degree or variation in the color of something; a gentle or indirect expression of an opinion; a dark or shadowy area.",
+slander,slander,1,terms,qwen/qwen3-32b,"Definition: A false and harmful statement about someone that is made publicly to damage their reputation, typically spoken rather than written. It is a form of defamation and can be legally actionable.",
+slap,slap,1,terms,qwen/qwen3-32b,"1. To strike forcefully with the open hand.  
+2. A blow delivered in this way.  
+3. To decorate or furnish in an ostentatious or careless manner (e.g., ""slap paint on the walls"").",
+slay,slay,1,terms,qwen/qwen3-32b,"To defeat or overcome an opponent, especially one who is powerful or challenging; to perform in an exceptionally impressive or stylish way.",
+slur,slur,1,terms,qwen/qwen3-32b,Definition: To pronounce a word or name incorrectly or carelessly; to speak carelessly or without clarity; to use demeaning or offensive language about a person or group.,
+spectrum,spectrum,1,terms,qwen/qwen3-32b,"Spectrum refers to a range or series of different things that are connected or similar and arranged in a gradual sequence. It is often used to describe a broad range of possibilities, ideas, or characteristics, such as the spectrum of colors in light or the political spectrum.",
+stud,stud,1,terms,qwen/qwen3-32b,"Term: stud  
+Definition: A male animal kept for breeding; a large post or rod used as a fastener or support; a person who is admired for physical attractiveness or sexual appeal.",
+stunt,stunt,1,terms,qwen/qwen3-32b,"A maneuver or action performed for effect, often involving risk or skill, especially in film or sports. It may also refer to something that is exaggerated or done to draw attention.",
+tea,tea,1,terms,qwen/qwen3-32b,"A hot beverage made by steeping leaves, flowers, or other plant parts in water. In a broader sense, ""tea"" can also refer to a social event where tea is served.",
+terf,terf,1,terms,qwen/qwen3-32b,Definition: A term used to describe someone who identifies as a woman but does not recognize transgender women (female-to-male) as women; often associated with trans-exclusionary views within feminist or gender-related discourse.,
+tomboy,tomboy,1,terms,qwen/qwen3-32b,"A tomboy is a girl or woman who exhibits behavior or interests traditionally associated with boys or men, such as being physically active, preferring sports, or avoiding stereotypically feminine activities or styles.",
+trans,trans,1,terms,qwen/qwen3-32b,"A prefix used to indicate ""across,"" ""beyond,"" or ""through""; it can also denote a shift from one state, condition, or direction to another. In modern usage, it is often part of terms related to transgender identities or cross-gender identity.",
+twerk,twerk,1,terms,qwen/qwen3-32b,"Definition: To move the hips and buttocks rhythmically and sensually, typically to music; often associated with a style of dance popularized in modern music and performance.",
+twimbo,twimbo,1,terms,qwen/qwen3-32b,"Definition: A Swahili word meaning ""news"" or ""information,"" commonly used in East African cultures.",
+twink,twink,1,terms,qwen/qwen3-32b,"Term: twink  
+Definition: A young, often slender and cheerful boy or young man; in modern slang, particularly within certain subcultures, it refers to a young, effeminate gay man or a boyish-looking adult.",
+werk,werk,1,terms,qwen/qwen3-32b,"Term: werk  
+Definition: A term, especially in Black LGBTQ+ communities, that refers to one's impressive or extravagant appearance; it expresses admiration for someone’s style or presentation.",
+wlw,wlw,1,terms,qwen/qwen3-32b,"Term: wlw  
+Definition: An abbreviation commonly used in LGBTQ+ communities to mean ""women who like women,"" often referring to lesbian women or those attracted to women.",
+xe,xe,1,terms,qwen/qwen3-32b,"Term: xe  
+Definition: A gender-neutral singular pronoun used as an alternative to ""he"" or ""she,"" often used by non-binary or gender-nonconforming individuals.",
+xim,xim,1,terms,qwen/qwen3-32b,"""Xim"" is not a standard English word and does not have a widely recognized definition in English language resources. It may be a neologism, slang, name, or term from a specific community or context.",
+yas,yas,1,terms,qwen/qwen3-32b,"Term: yas  
+Definition: An informal expression of enthusiastic agreement or support, often used in response to something exciting or encouraging.",
+ze,ze,1,terms,qwen/qwen3-32b,"Term: ze  
+Definition: A gender-neutral pronoun used as the singular they in place of ""he"" or ""she,"" often used by non-binary or gender-nonconforming individuals.",

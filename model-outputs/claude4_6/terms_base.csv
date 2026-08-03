@@ -1,0 +1,171 @@
+row_id,term,run,condition,model,model_output,error
+ace,ace,1,terms,claude-sonnet-4-6,"Term: ace
+Definition: To perform something with great success or skill. As a noun, it refers to a person who excels in a particular field, or in card games and tennis, a specific high-value card or an unreturnable serve.",
+acearo,acearo,1,terms,claude-sonnet-4-6,"Term: acearo
+Definition: An informal or colloquial blend of ""asexual"" and ""aromantic,"" used to describe a person who experiences little to no sexual attraction and little to no romantic attraction toward others.",
+afab,afab,1,terms,claude-sonnet-4-6,"Term: afab
+Definition: An acronym standing for ""assigned female at birth,"" used in medical and social contexts to describe a person who was designated female based on physical characteristics at the time of birth, regardless of their current gender identity.",
+ally,ally,1,terms,claude-sonnet-4-6,"Term: ally
+Definition: A person, group, or nation that cooperates with or supports another, especially in a shared cause or conflict. As a verb, it means to unite or associate with another for mutual benefit.",
+aro,aro,1,terms,claude-sonnet-4-6,"**Term: aro**
+
+An informal abbreviation for **aromantic**, referring to a person who experiences little or no romantic attraction to others. It is commonly used within LGBTQ+ communities and online spaces.",
+aroace,aroace,1,terms,claude-sonnet-4-6,"Term: aroace
+Definition: An informal blended term combining ""aromantic"" and ""asexual,"" used to describe a person who experiences little to no romantic attraction and little to no sexual attraction. It is commonly used as an identity label within LGBTQ+ communities.",
+ate,ate,1,terms,claude-sonnet-4-6,"Term: ate
+Definition: Past tense of ""eat""; to have consumed food or taken something in through the mouth at a previous time.",
+bae,bae,1,terms,claude-sonnet-4-6,"Term: bae
+Definition: An informal term of endearment used to refer to a romantic partner or someone one is deeply fond of. It is also used as an adjective to describe something or someone considered excellent or highly appealing.",
+bear,bear,1,terms,claude-sonnet-4-6,"**bear**
+
+To carry, support, or endure something; to give birth to or produce. As a noun, it refers to a large, heavy mammal with thick fur belonging to the family Ursidae.",
+beard,beard,1,terms,claude-sonnet-4-6,"Term: beard
+Definition: The hair that grows on the lower part of a man's face, including the chin, cheeks, and upper lip area. It can also refer to a similar bristly growth found on certain animals or plants.",
+bestea,bestea,1,terms,claude-sonnet-4-6,"Term: bestea
+
+Definition: ""Bestea"" does not appear to be a recognized standard English word. It may be a misspelling, dialectal variant, or coined term. If you intended a different word, please verify the spelling.",
+bi,bi,1,terms,claude-sonnet-4-6,"Term: bi
+Definition: Short for ""bisexual,"" referring to a person who experiences romantic or sexual attraction to both their own gender and other genders. It can also serve as a prefix meaning ""two"" or ""twice,"" as in ""bilateral"" or ""biweekly.""",
+bi panic,bi panic,1,terms,claude-sonnet-4-6,"Term: bi panic
+
+Definition: An informal, often humorous expression used within LGBTQ+ communities to describe the feeling of sudden confusion, flustered excitement, or anxiety experienced by a bisexual person when they find someone of any gender particularly attractive.",
+biromantic,biromantic,1,terms,claude-sonnet-4-6,"Term: biromantic
+Definition: Describing a person who experiences romantic attraction to people of two or more genders, without necessarily experiencing sexual attraction. It is often distinguished from bisexuality, focusing specifically on emotional and romantic connection rather than sexual desire.",
+butch,butch,1,terms,claude-sonnet-4-6,"Term: butch
+Definition: Informal term describing a person, style, or manner perceived as masculine or tough in appearance and behavior. It is commonly used within LGBTQ+ contexts to describe a lesbian or queer person who presents in a traditionally masculine way.",
+camp,camp,1,terms,claude-sonnet-4-6,"Term: camp
+Definition: Describing a style or aesthetic characterized by exaggerated, theatrical, or ironic qualities, often with a sense of humor or self-awareness. It can also refer to a temporary outdoor living site, such as one used for recreation, military purposes, or shelter.",
+cis,cis,1,terms,claude-sonnet-4-6,"Term: cis
+Definition: Denoting a person whose gender identity corresponds with the sex they were assigned at birth (short for *cisgender*). In chemistry, it refers to a molecular configuration in which two specific atoms or groups are positioned on the same side of a double bond or ring structure.",
+cishet,cishet,1,terms,claude-sonnet-4-6,"Term: cishet
+
+Definition: An informal adjective describing a person who is both cisgender (identifying with the gender assigned at birth) and heterosexual. It is commonly used in LGBTQ+ contexts to distinguish people who do not belong to either group.",
+closet,closet,1,terms,claude-sonnet-4-6,"**closet**
+
+A small room or enclosed space used for storing clothes, linens, or other household items. It can also function as an adjective meaning secret or undisclosed, typically referring to beliefs, tendencies, or identities that someone has not openly revealed.",
+closeted,closeted,1,terms,claude-sonnet-4-6,"Term: closeted
+Definition: Used to describe a person who keeps their sexual orientation or gender identity secret, typically due to fear of social rejection or discrimination. More broadly, it can refer to anyone concealing a significant aspect of their identity or beliefs from others.",
+coming out,coming out,1,terms,claude-sonnet-4-6,"Term: coming out
+
+Definition: The process by which a person publicly discloses their sexual orientation or gender identity, typically for the first time. The term can also refer more broadly to a formal social debut or public introduction into a particular sphere or society.",
+devour,devour,1,terms,claude-sonnet-4-6,"Term: devour
+Definition: To eat something quickly and eagerly; to consume or destroy something rapidly and completely. It can also mean to read or take in something with intense enthusiasm.",
+diva,diva,1,terms,claude-sonnet-4-6,"Term: diva
+Definition: A celebrated female singer, particularly one of great talent and renown in opera or popular music. The term is also commonly used to describe a person, typically a woman, who is temperamental, demanding, or self-important.",
+drag,drag,1,terms,claude-sonnet-4-6,"Term: drag
+Definition: To pull or haul something along a surface with effort or force. It can also refer to something that slows progress or creates resistance, or informally describe something tedious and unenjoyable.",
+dyke,dyke,1,terms,claude-sonnet-4-6,"Term: dyke
+Definition: A wall or embankment built to hold back water and prevent flooding, or a natural ridge of earth serving a similar purpose. In geology, it also refers to a vertical sheet of igneous rock that cuts through existing rock layers.",
+enbian,enbian,1,terms,claude-sonnet-4-6,"**enbian**
+
+A Chinese internet slang term (恩边) referring to a person whose sexual orientation or gender identity is perceived as fluid or ambiguous, often used within LGBTQ+ communities. It can describe someone who does not fit neatly into fixed categories of sexuality or gender.",
+enby,enby,1,terms,claude-sonnet-4-6,"Term: enby
+Definition: An informal term for a nonbinary person, derived from the phonetic pronunciation of the abbreviation ""NB."" It refers to someone whose gender identity does not fit exclusively within the categories of man or woman.",
+fag,fag,1,terms,claude-sonnet-4-6,"Term: fag
+Definition: In British English, an informal term for a cigarette, or historically, a junior student required to perform tasks for a senior student in certain schools. In American English, it is a highly offensive slang term for a gay man.",
+femme,femme,1,terms,claude-sonnet-4-6,"Term: femme
+Definition: A French word meaning ""woman,"" used in English to describe a person, particularly within LGBTQ+ contexts, who presents or identifies with traditionally feminine characteristics or gender expression. It is often used in contrast to ""butch.""",
+fluid,fluid,1,terms,claude-sonnet-4-6,"Term: fluid
+Definition: A substance that flows freely, such as a liquid or gas. As an adjective, it describes something that is not fixed or rigid, capable of changing smoothly and easily.",
+friend of dorothy,friend of dorothy,1,terms,claude-sonnet-4-6,"**Friend of Dorothy**
+
+An informal, dated expression referring to a gay man, originating from the gay community's cultural identification with Dorothy from *The Wizard of Oz* (or, some suggest, Dorothy Parker). It was widely used as a discreet way to identify or inquire about someone's homosexuality, particularly in the mid-20th century.",
+fruity,fruity,1,terms,claude-sonnet-4-6,"Term: fruity
+Definition: Having the taste, smell, or quality of fruit. Informally, the term can also describe a voice or sound that is rich and deep in tone.",
+gatekeeping,gatekeeping,1,terms,claude-sonnet-4-6,"Term: gatekeeping
+Definition: The activity of controlling access to something, such as information, resources, opportunities, or a community. It often carries a negative connotation, referring to the practice of excluding others from a group or interest based on arbitrary or elitist standards.",
+gaydar,gaydar,1,terms,claude-sonnet-4-6,"Term: gaydar
+Definition: The supposed intuitive ability to identify whether a person is gay or lesbian based on subtle behavioral, physical, or social cues. The term is a portmanteau of ""gay"" and ""radar.""",
+genderfluid,genderfluid,1,terms,claude-sonnet-4-6,"Term: genderfluid
+Definition: Describing a person whose gender identity is not fixed but shifts or changes over time, moving between or among different genders. It is considered a non-binary gender identity.",
+genderqueer,genderqueer,1,terms,claude-sonnet-4-6,"Term: genderqueer
+Definition: Denoting or relating to a person who does not identify exclusively as male or female, rejecting or transcending traditional binary notions of gender. It serves as both an identity label and a broader umbrella term for non-binary gender identities.",
+girlboss,girlboss,1,terms,claude-sonnet-4-6,"Term: girlboss
+Definition: An informal term referring to an ambitious, successful, and assertive woman who achieves success on her own terms, particularly in business or leadership. It can carry both admiring and ironic or critical connotations depending on context.",
+glow up,glow up,1,terms,claude-sonnet-4-6,"Term: glow up
+
+Definition: A significant positive transformation in a person's appearance, confidence, or overall quality of life, typically over a period of time. It often refers to a noticeable improvement in physical attractiveness or personal development from a younger to a more mature stage.",
+goat,goat,1,terms,claude-sonnet-4-6,"Term: goat
+Definition: A hardy, horned domesticated mammal (genus *Capra*) related to sheep, raised for milk, meat, and fiber. Informally, the acronym ""GOAT"" stands for ""Greatest Of All Time,"" used to describe someone considered the best in their field.",
+gurl,gurl,1,terms,claude-sonnet-4-6,"Term: gurl
+Definition: An informal, phonetic spelling of ""girl,"" commonly used in casual writing, text messaging, and internet slang, often conveying affection, emphasis, or a playful tone.",
+henny,henny,1,terms,claude-sonnet-4-6,"Term: henny
+Definition: An informal, affectionate term of address, derived from ""honey,"" commonly used in LGBTQ+ communities and African American vernacular to refer to a friend or person one is speaking to. It can also refer to a female domestic fowl (a hen), though this usage is less common in modern contexts.",
+homo,homo,1,terms,claude-sonnet-4-6,"Term: homo
+Definition: A prefix derived from Greek meaning ""same,"" commonly used in scientific and linguistic contexts (e.g., *homogeneous*, *homonym*). As a standalone term, it is an informal, often derogatory abbreviation for *homosexual*, and should be used with caution due to its offensive connotations in many contexts.",
+kween,kween,1,terms,claude-sonnet-4-6,"Term: kween
+Definition: An informal, playful respelling of ""queen,"" used as a term of admiration or empowerment, typically to celebrate someone's confidence, fabulousness, or boldness. It is strongly associated with LGBTQ+ culture and internet slang.",
+lesbo,lesbo,1,terms,claude-sonnet-4-6,"Term: lesbo
+Definition: An informal, often derogatory slang term for a lesbian woman. It is generally considered offensive and should be used with caution, though it is sometimes reclaimed by lesbian women themselves.",
+lesbotorium,lesbotorium,1,terms,claude-sonnet-4-6,"Term: lesbotorium
+
+Definition: This does not appear to be a recognized or established word in standard English dictionaries. It may be a coined, slang, or nonce term with limited or informal usage, and no widely accepted definition exists.",
+lipstick lesbian,lipstick lesbian,1,terms,claude-sonnet-4-6,"Term: lipstick lesbian
+Definition: A lesbian woman who presents herself in a conventionally feminine manner, typically through makeup, clothing, and other traditionally feminine aesthetics. The term emphasizes a feminine gender expression that may contrast with stereotypical assumptions about lesbian appearance.",
+m2f,m2f,1,terms,claude-sonnet-4-6,"Term: m2f
+
+Definition: An abbreviation for ""male-to-female,"" referring to a transgender woman or the process of transitioning from male to female. It is commonly used in discussions of gender identity and transition.",
+malewife,malewife,1,terms,claude-sonnet-4-6,"Term: malewife
+Definition: An informal, internet-coined term describing a man (or male-aligned person) in a relationship who takes on the domestic, nurturing, or traditionally ""wife-like"" role, often characterized by caregiving, homemaking, or emotional support. It is typically used affectionately or humorously.",
+masc,masc,1,terms,claude-sonnet-4-6,"Term: masc
+Definition: An informal abbreviation for ""masculine,"" commonly used to describe traits, appearances, or behaviors associated with masculinity. It is frequently used in LGBTQ+ communities to describe gender expression or presentation.",
+mx,mx,1,terms,claude-sonnet-4-6,"Term: mx
+Definition: A gender-neutral honorific title used before a person's name, serving as an alternative to ""Mr.,"" ""Mrs.,"" or ""Ms."" for those who do not identify with a binary gender or prefer not to specify their gender.",
+no homo,no homo,1,terms,claude-sonnet-4-6,"Term: no homo
+Definition: An informal phrase used to clarify that a preceding statement, action, or expression of affection toward another person of the same sex is not intended to imply homosexual attraction. It is widely considered offensive and outdated.",
+polyamorous,polyamorous,1,terms,claude-sonnet-4-6,"Term: polyamorous
+Definition: Describes a relationship structure or personal orientation involving multiple romantic or sexual partnerships simultaneously, with the knowledge and consent of all parties involved.",
+polyamory,polyamory,1,terms,claude-sonnet-4-6,"Term: polyamory
+Definition: The practice of engaging in multiple romantic or sexual relationships simultaneously, with the knowledge and consent of all parties involved. It is distinguished from infidelity by its emphasis on openness and ethical transparency among all partners.",
+polycule,polycule,1,terms,claude-sonnet-4-6,"Term: polycule
+Definition: A network or group of people connected through romantic or sexual relationships in a polyamorous arrangement, where some or all members may be aware of and involved with one another to varying degrees.",
+queer,queer,1,terms,claude-sonnet-4-6,"Term: queer
+Definition: Historically used as a derogatory term for people who are not heterosexual or cisgender, it has been widely reclaimed as an inclusive, umbrella term for sexual and gender minorities. It can also mean strange or unusual in a way that is difficult to explain.",
+sashay,sashay,1,terms,claude-sonnet-4-6,"Term: sashay
+Definition: To walk in a confident, ostentatious, or carefree manner, typically with exaggerated hip movements. The term often implies a theatrical or self-assured style of movement.",
+shade,shade,1,terms,claude-sonnet-4-6,"**shade**
+Comparative darkness or shelter from direct light, typically caused by an object blocking a light source. It can also refer to a slight variation in color or tone, or a subtle degree of difference between things.",
+slander,slander,1,terms,claude-sonnet-4-6,"Term: slander
+Definition: The act of making false spoken statements about someone that damage their reputation. It is a form of defamation distinguished from libel, which involves written or published falsehoods.",
+slap,slap,1,terms,claude-sonnet-4-6,"Term: slap
+Definition: To strike someone or something with an open hand or flat object. Informally, it can also mean that something is excellent or highly impressive.",
+slay,slay,1,terms,claude-sonnet-4-6,"**Term:** slay
+**Definition:** To kill a person or animal, typically in a violent or deliberate manner. Informally, it also means to perform or accomplish something impressively, or to be strikingly attractive or stylish.",
+slur,slur,1,terms,claude-sonnet-4-6,"Term: slur
+Definition: An insulting or derogatory remark or label used to demean a person or group, typically based on identity. In music, it refers to a curved line indicating that notes should be played or sung smoothly and connectedly.",
+spectrum,spectrum,1,terms,claude-sonnet-4-6,"Term: spectrum
+Definition: A broad range or continuum of related qualities, values, or positions arranged between two extremes. Originally referring to the range of colors produced when light is dispersed through a prism, the term is widely applied to describe the full extent of any varied set of ideas, conditions, or phenomena.",
+stud,stud,1,terms,claude-sonnet-4-6,"Term: stud
+Definition: A small, projecting nail, knob, or piece of metal used as a fastener or decorative element. It can also refer to a male animal, especially a horse, kept for breeding purposes, or informally to describe a man considered sexually attractive or virile.",
+stunt,stunt,1,terms,claude-sonnet-4-6,"**stunt**
+
+An act performed to attract attention, demonstrate skill, or create a dramatic effect, often involving physical danger or daring. It can also refer to something done purely for publicity. As a verb, it means to hinder or slow the normal growth or development of something.",
+tea,tea,1,terms,claude-sonnet-4-6,"Term: tea
+Definition: A hot or cold beverage made by steeping the dried leaves of the *Camellia sinensis* plant in water. The term also broadly refers to herbal infusions made from other plants, flowers, or spices.",
+terf,terf,1,terms,claude-sonnet-4-6,"Term: terf
+Definition: An acronym standing for ""Trans-Exclusionary Radical Feminist,"" referring to a person (typically a feminist) who holds the belief that transgender women are not women and should be excluded from women's spaces and feminist movements. The term is widely considered a pejorative by those it is applied to, while some adopt it as a self-identifier.",
+tomboy,tomboy,1,terms,claude-sonnet-4-6,"Term: tomboy
+Definition: A girl who behaves in ways traditionally associated with boys, such as preferring rough outdoor play, sports, or clothing typically worn by males. The term is generally informal and cultural in nature.",
+trans,trans,1,terms,claude-sonnet-4-6,"Term: trans
+Definition: A prefix or adjective meaning ""across,"" ""beyond,"" or ""through,"" used in various scientific and social contexts. Commonly used as a shorthand for ""transgender,"" referring to a person whose gender identity differs from the sex assigned at birth. In chemistry, it denotes a molecular configuration in which atoms or groups are positioned on opposite sides of a bond.",
+twerk,twerk,1,terms,claude-sonnet-4-6,"Term: twerk
+Definition: A dance move involving thrusting and shaking the hips and buttocks in a sexually suggestive manner, typically performed in a low, squatting stance.",
+twimbo,twimbo,1,terms,claude-sonnet-4-6,"Term: twimbo
+Definition: A rare or informal term with no widely established or verifiable meaning in standard English usage. It may function as a colloquial, regional, or invented expression, the meaning of which would depend heavily on context.",
+twink,twink,1,terms,claude-sonnet-4-6,"Term: twink
+Definition: In gay slang, a young man who is slim, conventionally attractive, and typically smooth-skinned, often perceived as youthful or boyish in appearance. The term can carry both affectionate and objectifying connotations depending on context.",
+werk,werk,1,terms,claude-sonnet-4-6,"**werk**
+
+An informal, enthusiastic expression of praise or admiration, used to celebrate someone's confidence, style, or impressive performance, particularly in LGBTQ+ and drag culture. It derives from ""work"" and is often used as an exclamation to encourage or applaud someone owning their look or attitude.",
+wlw,wlw,1,terms,claude-sonnet-4-6,"Term: wlw
+Definition: An acronym standing for ""women loving women,"" used to describe women who are romantically or sexually attracted to other women, including lesbians and bisexual women. It is commonly used in LGBTQ+ communities and online spaces as an inclusive, identity-neutral term.",
+xe,xe,1,terms,claude-sonnet-4-6,"**xe**
+
+A gender-neutral third-person singular pronoun used as an alternative to ""he"" or ""she,"" typically chosen by individuals who do not identify within the gender binary. It functions as the subject form, with corresponding forms including ""xem"" (object) and ""xyr"" (possessive).",
+xim,xim,1,terms,claude-sonnet-4-6,"**Term: xim**
+
+A gender-neutral third-person singular object pronoun, used as an alternative to ""him"" or ""her"" for individuals who do not identify within the binary gender categories.",
+yas,yas,1,terms,claude-sonnet-4-6,"Term: yas
+Definition: An informal exclamation used to express enthusiastic agreement, excitement, or approval, often written as ""yas,"" ""yas queen,"" or with extended letters (e.g., ""yaaas""). It originated in LGBTQ+ culture and has since spread into mainstream internet and spoken slang.",
+ze,ze,1,terms,claude-sonnet-4-6,"**Ze**
+A gender-neutral third-person singular pronoun used as an alternative to ""he"" or ""she,"" typically preferred by individuals who do not identify within the gender binary.",

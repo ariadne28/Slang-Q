@@ -1,0 +1,152 @@
+row_id,term,run,condition,model,model_output,error
+ace,ace,1,terms,claude-sonnet-4-6,"**ace**
+
+Short for *asexual*; refers to someone who experiences little or no sexual attraction. Often used as an identity label within the LGBTQ+ community, and connects to the broader ""ace spectrum"" which includes demisexual and graysexual identities.",
+acearo,acearo,1,terms,claude-sonnet-4-6,"**acearo**
+A combined term referring to someone who identifies as both asexual (ace) and aromantic (aro), experiencing little to no sexual attraction and little to no romantic attraction. Often used as a shorthand within the ace/aro community.",
+afab,afab,1,terms,claude-sonnet-4-6,"**AFAB** stands for ""Assigned Female at Birth,"" referring to the sex designation given to a person at birth based on their physical anatomy. It is commonly used in queer and trans communities to describe a person's birth-assigned sex without making assumptions about their current gender identity.",
+ally,ally,1,terms,claude-sonnet-4-6,"**ally**
+A person who is not part of the LGBTQ+ community but supports and advocates for queer rights and inclusion. In some queer spaces, the term is used skeptically or ironically to describe someone who claims support but fails to act meaningfully on it.",
+aro,aro,1,terms,claude-sonnet-4-6,"**aro**
+Short for ""aromantic,"" referring to a person who experiences little to no romantic attraction toward others. It is both an identity label and a descriptor used within the asexual/aromantic (aspec) community.",
+aroace,aroace,1,terms,claude-sonnet-4-6,"**aroace**
+A combined identity label for someone who is both aromantic (experiencing little to no romantic attraction) and asexual (experiencing little to no sexual attraction). Often used by people who identify with both orientations simultaneously as a unified identity rather than listing them separately.",
+ate,ate,1,terms,claude-sonnet-4-6,"**ate**
+
+Past tense of ""devour""; used to say that someone performed exceptionally well, completely nailed a look, performance, or moment. Often paired with ""left no crumbs"" to emphasize that the execution was flawless.",
+bae,bae,1,terms,claude-sonnet-4-6,"**bae**
+
+An affectionate term for a romantic partner or someone you have a crush on, derived from ""before anyone else."" Widely used across queer communities as a gender-neutral alternative to boyfriend/girlfriend.",
+bear,bear,1,terms,claude-sonnet-4-6,"**Bear:** A gay or bisexual man who has a larger, heavier build and typically has a lot of body hair. Bears have a strong community identity within queer culture, with their own subculture, events, and pride symbols (often the bear pride flag).",
+beard,beard,1,terms,claude-sonnet-4-6,"**beard**
+A person (often of a different gender) who dates or marries a closeted LGBTQ+ individual to conceal their sexuality or gender identity from others. The arrangement may be mutual, arranged, or sometimes unknowing on the beard's part.",
+bestea,bestea,1,terms,claude-sonnet-4-6,"**bestea**
+
+A portmanteau of ""bestie"" and ""tea,"" referring to a close friend with whom you share gossip, secrets, or drama. It implies a bond built on mutual trust and the exchange of juicy information.",
+bi,bi,1,terms,claude-sonnet-4-6,"**bi**
+Short for bisexual; describing a person who experiences attraction to people of their own gender and other genders. Commonly used as both an adjective and a casual self-identifier within LGBTQ+ spaces.",
+bi panic,bi panic,1,terms,claude-sonnet-4-6,"**bi panic**
+The overwhelming feeling of attraction, confusion, or flustered excitement a bisexual person experiences when encountering someone they find attractive, often making it difficult to determine someone's gender or their own feelings. It is frequently used humorously to describe the sensation of being simultaneously attracted to multiple people or genders at once.",
+biromantic,biromantic,1,terms,claude-sonnet-4-6,"**biromantic**
+Describing a person who experiences romantic attraction to two or more genders, regardless of sexual attraction. It is often used by people who identify as asexual or otherwise distinguish between their romantic and sexual orientations.",
+butch,butch,1,terms,claude-sonnet-4-6,"**butch**
+A term for a person, typically but not exclusively a lesbian or queer woman, who presents in a masculine or traditionally ""male-coded"" way in terms of appearance, demeanor, or gender expression. It can be both an adjective and a noun, and many reclaim it as a proud identity rather than a pejorative.",
+camp,camp,1,terms,claude-sonnet-4-6,"**camp**
+An aesthetic sensibility characterized by exaggerated, theatrical, and often humorous artifice that delights in irony, excess, and ""bad taste"" as a form of style. Deeply rooted in queer culture, it celebrates the performative and artificial over the natural or sincere.",
+cis,cis,1,terms,claude-sonnet-4-6,"**cis** (also *cisgender*): Describes a person whose gender identity aligns with the sex they were assigned at birth. It is the antonym of *transgender* and is used as a neutral, non-othering descriptor rather than treating ""normal"" as a default.",
+cishet,cishet,1,terms,claude-sonnet-4-6,"**cishet**
+A portmanteau of ""cisgender"" and ""heterosexual,"" referring to someone who is both cisgender (identifying with their birth-assigned gender) and straight. Often used in queer spaces to describe people who exist outside LGBTQ+ experiences, sometimes with a critical or dismissive tone.",
+closet,closet,1,terms,claude-sonnet-4-6,"**closet**
+A metaphorical space representing concealment of one's queer identity, sexuality, or gender from others. Being ""in the closet"" means keeping this hidden, while ""coming out of the closet"" refers to disclosing it to others.",
+closeted,closeted,1,terms,claude-sonnet-4-6,"**closeted**
+Describing someone who has not publicly disclosed or acknowledged their LGBTQ+ identity, either to others or sometimes to themselves. The term implies a sense of concealment or suppression of one's true self.",
+coming out,coming out,1,terms,claude-sonnet-4-6,"**Coming out** refers to the process of disclosing one's LGBTQ+ identity — such as sexual orientation or gender identity — to others, whether to individuals, a group, or publicly. It is often understood as an ongoing, lifelong process rather than a single event, since new social contexts continuously arise where a person may choose to disclose or not disclose their identity.",
+devour,devour,1,terms,claude-sonnet-4-6,"To perform something exceptionally well, leaving no room for critique. Often used to praise someone's look, performance, or overall execution.",
+diva,diva,1,terms,claude-sonnet-4-6,"**diva**
+A celebrated, larger-than-life woman — often a singer or performer — known for her commanding presence, exceptional talent, and unapologetic confidence. In queer culture, the term is used with deep reverence, particularly within gay male and drag communities, where iconic figures like Mariah Carey, Whitney Houston, and Celine Dion are worshipped as divas. It can also describe someone who carries themselves with dramatic flair and high standards, sometimes playfully implying they're high-maintenance.",
+drag,drag,1,terms,claude-sonnet-4-6,"**drag**
+The art form and performance practice in which a person (most commonly, but not exclusively, a gay man) dresses in exaggerated clothing, makeup, and mannerisms typically associated with another gender, often for entertainment. Drag can be theatrical and campy, and encompasses various styles including drag queens, drag kings, and gender-bending expressions.",
+dyke,dyke,1,terms,claude-sonnet-4-6,"**dyke**
+A reclaimed term for a lesbian, often connoting a masculine or butch presentation, though it has broadened to apply to lesbians generally. Originally a slur, it has been widely reclaimed within queer communities as a term of pride and solidarity, though its reception can vary depending on who uses it.",
+enbian,enbian,1,terms,claude-sonnet-4-6,"**enbian**
+
+A term for non-binary people who are attracted to other non-binary people, roughly parallel to ""lesbian"" or ""gay"" but specific to non-binary identity. It combines ""enby"" (a phonetic spelling of ""NB,"" short for non-binary) with the suffix ""-ian"" from ""lesbian.""",
+enby,enby,1,terms,claude-sonnet-4-6,"**enby**
+
+An informal spoken/written form of ""NB"" (non-binary), referring to a person who does not exclusively identify as a man or woman. It functions both as a noun (""an enby"") and informally as an adjective within queer communities.",
+fag,fag,1,terms,claude-sonnet-4-6,"**fag**
+
+A reclaimed slur originally used as a derogatory term for a gay man, now often used affectionately within queer communities as a self-identifier or term of endearment between peers. Its use remains context-dependent — empowering when used within the community, but still considered offensive when used by outsiders.",
+femme,femme,1,terms,claude-sonnet-4-6,"**femme**
+A queer identity, most commonly used by women or non-binary people, referring to someone who presents or identifies in a feminine way. It often carries a specifically queer political and cultural weight, distinguishing it from simply being ""feminine"" — a femme is feminine *on their own terms*, within a queer context.",
+fluid,fluid,1,terms,claude-sonnet-4-6,"**fluid**
+Short for ""gender fluid"" or used more broadly to describe someone whose identity (gender or sexuality) is not fixed and may shift over time. It implies flexibility and fluidity rather than a static label.",
+friend of dorothy,friend of dorothy,1,terms,claude-sonnet-4-6,"**Friend of Dorothy**
+A coded phrase historically used to discreetly identify oneself or another person as gay, originating from the mid-20th century when being openly queer was dangerous. The ""Dorothy"" refers to Judy Garland's iconic character from *The Wizard of Oz*, whose devoted gay fanbase made the reference recognizable within the community while remaining opaque to outsiders.",
+fruity,fruity,1,terms,claude-sonnet-4-6,"**fruity**
+An adjective used to describe someone or something as visibly or stereotypically queer, often in a celebratory or affectionate way. It can refer to gender-nonconforming aesthetics, mannerisms, or energy, and is frequently used as a term of endearment or self-identification within queer communities.",
+gatekeeping,gatekeeping,1,terms,claude-sonnet-4-6,"**Gatekeeping** refers to the practice of policing who is considered ""queer enough"" to belong to LGBTQ+ spaces or identity labels, often based on arbitrary standards like relationship history, presentation, or level of outness. It can also refer more broadly to controlling access to any community, aesthetic, or subculture by dismissing newcomers or those deemed insufficiently authentic.",
+gaydar,gaydar,1,terms,claude-sonnet-4-6,"**gaydar**
+The intuitive ability to detect whether someone is gay or queer, often based on subtle social cues, mannerisms, appearance, or behavior. The term blends ""gay"" and ""radar.""",
+genderfluid,genderfluid,1,terms,claude-sonnet-4-6,"**genderfluid**
+A gender identity in which a person's gender shifts or fluctuates over time, moving between two or more genders rather than remaining fixed. Someone who is genderfluid may feel like a woman on some days, a man on others, or somewhere else entirely on the gender spectrum.",
+genderqueer,genderqueer,1,terms,claude-sonnet-4-6,"**genderqueer**
+
+An identity term for someone whose gender falls outside of, combines, or moves between the traditional binary categories of man and woman. It can function as both an umbrella term and a specific identity, often overlapping with nonbinary, though some people distinguish between the two.",
+girlboss,girlboss,1,terms,claude-sonnet-4-6,"**girlboss**: A woman or femme person who is ambitious, powerful, and unapologetically in charge. In queer contexts, it is often used ironically or humorously to praise someone for a bold, chaotic, or morally questionable action, reclaiming the term from its originally earnest corporate feminist usage.",
+glow up,glow up,1,terms,claude-sonnet-4-6,"**glow up**
+A transformation or significant improvement in someone's appearance, confidence, or overall presence — often used to celebrate how far someone has come. In queer contexts, it frequently refers to someone fully stepping into their identity, style, or self-expression after a period of self-discovery or hardship.",
+goat,goat,1,terms,claude-sonnet-4-6,"**goat**
+
+An acronym standing for ""Greatest Of All Time,"" used to praise someone who has delivered an exceptional performance, look, or moment. Often used in the same celebratory context as ""devoured"" or ""ate,"" affirming that someone's execution was flawless and unmatched.",
+gurl,gurl,1,terms,claude-sonnet-4-6,"**gurl**
+An affectionate or emphatic spelling of ""girl,"" used as a term of address among queer people regardless of gender. It often conveys camaraderie, playful scolding, encouragement, or dramatic emphasis.",
+henny,henny,1,terms,claude-sonnet-4-6,"**henny**
+A term of endearment used to address a friend or fellow queer person, derived from ""honey."" Popularized by drag culture and ballroom communities, it carries a campy, affectionate tone.",
+homo,homo,1,terms,claude-sonnet-4-6,"**homo**
+A casual, often reclaimed shorthand for ""homosexual,"" used within queer communities as a self-referential or affectionate term. While historically used as a slur, many gay and queer people have reclaimed it as a neutral or playful label for themselves or their community.",
+kween,kween,1,terms,claude-sonnet-4-6,"**kween**
+An affectionate, campy spelling of ""queen"" used to celebrate someone — often a queer person, drag performer, or woman — who is fierce, fabulous, or commanding respect. It emphasizes admiration and hype, frequently used as a term of address or exclamation.",
+lesbo,lesbo,1,terms,claude-sonnet-4-6,"**lesbo**
+An informal, often reclaimed slang term for a lesbian. While historically used as a slur, many lesbians use it affectionately among themselves, though it can still be considered offensive when used by outsiders.",
+lesbotorium,lesbotorium,1,terms,claude-sonnet-4-6,"**lesbotorium**
+
+An informal, playful term for a space or gathering place predominantly occupied by or associated with lesbians, such as a bar, venue, or social event. It carries an affectionate, humorous tone and is typically used within the community.",
+lipstick lesbian,lipstick lesbian,1,terms,claude-sonnet-4-6,"**lipstick lesbian**
+A lesbian or queer woman who presents in a traditionally feminine way, often wearing makeup, dresses, and other conventionally ""girly"" aesthetics. The term reclaims the idea that lesbians must look masculine, celebrating femme identity within queer women's communities.",
+m2f,m2f,1,terms,claude-sonnet-4-6,"**m2f**
+Abbreviation for ""male-to-female,"" used to describe a transgender woman's transition direction. It is an older clinical term that has largely fallen out of favor in many queer communities, as it is now more common to simply identify someone as a trans woman.",
+malewife,malewife,1,terms,claude-sonnet-4-6,"**malewife**
+A man (or masc-presenting person) in a relationship who occupies a traditionally feminine domestic or nurturing role, often characterized as soft, caring, and home-oriented. The term is used affectionately, often applied to fictional characters or real people, and is frequently paired with its counterpart ""girlboss"" (the dominant, ambitious partner).",
+masc,masc,1,terms,claude-sonnet-4-6,"**masc**
+
+Short for ""masculine,"" used to describe a person's gender expression, aesthetic, or presentation that leans toward traditionally masculine traits. Commonly used in queer and LGBTQ+ spaces to identify or categorize gender presentation, as in ""masc of center"" or phrases like ""masc4masc"" in gay male dating contexts.",
+mx,mx,1,terms,claude-sonnet-4-6,"**Mx** is a gender-neutral honorific (equivalent to Mr., Ms., or Mrs.) used by non-binary, genderqueer, or gender-nonconforming people who do not wish to indicate their gender through a gendered title. It is pronounced ""mix"" or ""mux.""",
+no homo,no homo,1,terms,claude-sonnet-4-6,"**no homo**
+A phrase used ironically or sarcastically within queer spaces to mock or reclaim the homophobic origin of the term, which was used in straight culture to deflect any perceived queerness from a statement. Queer people often deploy it humorously to highlight the absurdity of the original usage.",
+polyamorous,polyamorous,1,terms,claude-sonnet-4-6,"**Definition:** Describing a person who engages in or is open to having multiple romantic and/or sexual relationships simultaneously, with the knowledge and consent of all involved. It is both an identity and a relationship structure, distinct from cheating or casual non-monogamy in its emphasis on ethical transparency.",
+polyamory,polyamory,1,terms,claude-sonnet-4-6,"**Polyamory** is the practice of having multiple romantic and/or sexual relationships simultaneously, with the knowledge and consent of everyone involved. It is distinct from cheating in that all partners are aware of and agree to the relationship structure.",
+polycule,polycule,1,terms,claude-sonnet-4-6,"**polycule**: A network of people connected through polyamorous relationships, which may or may not all involve each other directly. The term blends ""poly"" and ""molecule,"" reflecting how the group's structure can resemble a molecular diagram with interconnected nodes.",
+queer,queer,1,terms,claude-sonnet-4-6,"**Definition:** An umbrella term reclaimed by LGBTQ+ communities to describe non-heterosexual and/or non-cisgender identities, often used by those who reject more specific labels. It can also function as a broader political and cultural identity signaling a rejection of heteronormativity and gender norms.",
+sashay,sashay,1,terms,claude-sonnet-4-6,"**sashay**
+To walk or move with exaggerated, confident flair, typically with swaying hips. In drag and ballroom culture, it refers to a stylish, performative strut that commands attention.",
+shade,shade,1,terms,claude-sonnet-4-6,"**shade**
+A subtle or overt expression of disrespect, contempt, or criticism directed at someone, often delivered with wit or indirectness. Rooted in Black and Latino ballroom culture, throwing shade implies a level of artful disdain — the insult is implied rather than stated outright.",
+slander,slander,1,terms,claude-sonnet-4-6,"**Definition:** To speak negatively or critically about a drag performer or queer icon's look, performance, or overall presentation — often used ironically or playfully, as in claiming that calling someone's flawless execution ""slander"" would be an injustice. Frequently appears in the phrase ""I will not hear this slander,"" meaning refusal to accept any criticism of someone considered iconic.",
+slap,slap,1,terms,claude-sonnet-4-6,"**slap**
+To be impressively good or excellent, especially in reference to music, a look, or a performance. Often used to affirm that something hits hard or exceeds expectations.",
+slay,slay,1,terms,claude-sonnet-4-6,"To perform something exceptionally well or to look stunning, often used to praise someone's confidence, appearance, or overall execution. Commonly used as an exclamation (""Slay!"") to hype someone up.",
+slur,slur,1,terms,claude-sonnet-4-6,"**slur**
+A word or phrase used to demean or attack someone based on their identity, particularly their sexual orientation or gender identity. Many queer communities have reclaimed certain slurs (such as ""queer"" itself) and use them as terms of empowerment or self-identification, though reclaimed slurs are generally considered appropriate only for use within the community.",
+spectrum,spectrum,1,terms,claude-sonnet-4-6,"**spectrum**
+A range or continuum, commonly used in queer contexts to describe the breadth of identities within a category — such as the gender spectrum or sexuality spectrum — emphasizing that these experiences are not binary but exist in infinite variation. Often used in phrases like ""on the spectrum"" to indicate that someone's identity falls somewhere along a particular continuum rather than at a fixed point.",
+stud,stud,1,terms,claude-sonnet-4-6,"**stud**
+A masculine-presenting lesbian or queer woman, particularly used within Black LGBTQ+ communities. The term carries cultural significance and is distinct from simply meaning ""butch,"" encompassing a specific identity rooted in Black queer culture.",
+stunt,stunt,1,terms,claude-sonnet-4-6,"**stunt**
+To show off or perform impressively, often in reference to appearance, fashion, or a bold display of confidence. Similar to ""serving"" or ""snatching wigs,"" it emphasizes doing something with undeniable skill or flair.",
+tea,tea,1,terms,claude-sonnet-4-6,"**Tea** refers to gossip, secrets, or juicy information being shared, often about drama or scandal. To ""spill the tea"" means to reveal such information.",
+terf,terf,1,terms,claude-sonnet-4-6,"**TERF** stands for ""Trans-Exclusionary Radical Feminist,"" referring to someone (often a cisgender woman) who identifies as a feminist but holds anti-transgender views, particularly opposing the inclusion of trans women in women's spaces. The term is widely used in queer communities to call out transphobia dressed up in feminist language.",
+tomboy,tomboy,1,terms,claude-sonnet-4-6,"**tomboy**
+A girl or woman who presents or behaves in traditionally masculine ways, such as wearing masculine clothing, having short hair, or engaging in stereotypically ""male"" interests. In queer contexts, it often overlaps with butch or masc lesbian identity, and some use it as a softer or more playful label for gender nonconformity.",
+trans,trans,1,terms,claude-sonnet-4-6,"**trans**
+Short for ""transgender,"" referring to a person whose gender identity differs from the sex they were assigned at birth. Widely used as both an adjective (""trans woman,"" ""trans man"") and a standalone identity label within LGBTQ+ communities.",
+twerk,twerk,1,terms,claude-sonnet-4-6,"**twerk**
+
+A dance move involving rapid, rhythmic hip and buttocks oscillations, often performed to hip-hop or club music. In queer spaces, twerking is celebrated as a form of confident, sexually liberated self-expression and is commonly seen at drag performances, pride events, and LGBTQ+ nightlife.",
+twimbo,twimbo,1,terms,claude-sonnet-4-6,"**twimbo**
+
+Definition: A portmanteau of ""twink"" and ""bimbo,"" referring to a young, conventionally attractive, often slim gay man who leans into an airheaded, ditzy, or hyperfeminine persona — whether genuinely or as an aesthetic. The term is generally playful and self-celebratory within queer spaces.",
+twink,twink,1,terms,claude-sonnet-4-6,"**twink**
+
+A gay slang term for a young man (typically in his late teens to mid-twenties) who is slim, smooth-bodied, and conventionally boyish or feminine in appearance. The term can be neutral, self-identifying, or sometimes pejorative depending on context.",
+werk,werk,1,terms,claude-sonnet-4-6,"**werk**
+An exclamation of praise and encouragement, typically directed at someone who is performing, serving a look, or executing something with confidence and skill. Derived from ""work,"" it is used to cheer someone on or celebrate their excellence, often in drag, ballroom, and broader queer culture.",
+wlw,wlw,1,terms,claude-sonnet-4-6,"**wlw**
+Stands for ""women loving women,"" an umbrella term referring to women (including trans women and nonbinary people who identify with womanhood) who are attracted to women. It encompasses lesbians, bisexual women, pansexual women, and others, and is commonly used as a community identifier in queer spaces.",
+xe,xe,1,terms,claude-sonnet-4-6,"**xe** is a gender-neutral third-person singular pronoun used as an alternative to ""he"" or ""she,"" typically used by nonbinary, genderqueer, or gender-nonconforming individuals. It is part of the ""xe/xem/xyr"" pronoun set.",
+xim,xim,1,terms,claude-sonnet-4-6,"**xim**
+
+A gender-neutral third-person object pronoun used as an alternative to ""him"" or ""her,"" part of the ""xe/xem/xir"" pronoun set used by some nonbinary and gender-nonconforming people.",
+yas,yas,1,terms,claude-sonnet-4-6,"**yas**
+An enthusiastic exclamation of excitement, approval, or affirmation, often used to celebrate someone's excellence, confidence, or fabulousness. It carries more energy and intensity than a standard ""yes"" and is frequently extended (""yas queen,"" ""yas kween"") to amplify praise.",
+ze,ze,1,terms,claude-sonnet-4-6,"**Ze** is a gender-neutral third-person singular pronoun used as an alternative to ""he"" or ""she,"" typically used by nonbinary or genderqueer people. It is often paired with the object pronoun ""hir"" (e.g., ze/hir).",
