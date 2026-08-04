@@ -67,16 +67,7 @@ The optional subcategories are:
 
 Multiple labels within the same field are separated by semicolons.
 
-#### Fields
-
-| Field | Description |
-|---|---|
-| `term` | Queer-related term included in the inventory. |
-| `definition` | Reference definition associated with the term. |
-| `category` | One or more broad taxonomy categories. |
-| `subcategory` | Optional linguistic subcategories. Empty cells indicate that no subcategory applies. |
-
-The inventory was constructed independently of the source corpus. Consequently, not all 118 terms occur in the final sentence dataset. A total of 77 terms are represented in valid examples.
+The taxonomy was constructed independently of the source corpus. Consequently, not all 118 terms occur in the final sentence dataset. A total of 77 terms are represented in valid examples.
 
 ### Sentence Dataset
 
