@@ -73,7 +73,7 @@ The taxonomy was constructed independently of the source corpus. Consequently, n
 
 `data/slangq_sentences.csv` contains the 1,024 unique user-generated sentences retained after manual filtering.
 
-The examples were derived from Urban Dictionary data previously released as part of the [SLANG benchmark by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox). The original source corpus was filtered for semantic relevance and harmful or vulgar content.
+The examples were derived from Urban Dictionary data previously released as part of the [SLANG benchmark by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox) The original source corpus was filtered for semantic relevance and harmful or vulgar content.
 
 The public release contains only the retained examples. Discarded candidate sentences and intermediate filtering labels are not included.
 
