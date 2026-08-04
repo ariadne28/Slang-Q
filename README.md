@@ -156,10 +156,7 @@ The `evaluation/` directory contains automatic and manual evaluation data.
 
 `evaluation/metrics_scores.csv` contains row-level model outputs, the three reference definitions used for evaluation, and the associated ROUGE-L and BERTScore values.
 
-Each generated definition was evaluated against three references:
-
-> the original human-authored taxonomy definition;
-> two manually validated shorter alternative definitions generated with GPT-5.5;
+Each generated definition was evaluated against three references: the original human-authored taxonomy definition, and two manually validated shorter alternative definitions generated with GPT-5.5.
 
 ROUGE-L and BERTScore were computed independently against each reference, and the final score was obtained by averaging across the three references.
 
