@@ -17,7 +17,7 @@ Slang-Q contains:
 - row-level ROUGE-L and BERTScore results;
 - manual annotations for a subset of 200 model outputs.
 
-The resource is intended to support research on community-specific language, slang understanding, definition generation, semantic disambiguation, and the limitations of automatic text-similarity metrics.
+The resource is intended to support research on community-specific language and slang.
 
 ## How to use this repository
 
@@ -71,11 +71,10 @@ The taxonomy was constructed independently of the source corpus. Consequently, n
 
 ### Sentence Dataset
 
-`data/slangq_sentences.csv` contains the 1,024 unique user-generated sentences retained after manual filtering.
+`data/slangq_sentences.csv` contains the 1,024 unique user-generated sentences retained after manual validation.
 
 The examples were derived from Urban Dictionary data previously released as part of the [SLANG benchmark by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox) The original source corpus was filtered for semantic relevance and harmful or vulgar content.
 
-The public release contains only the retained examples. Discarded candidate sentences and intermediate filtering labels are not included.
 
 #### Fields
 
@@ -156,7 +155,7 @@ The `evaluation/` directory contains automatic and manual evaluation data.
 
 `evaluation/metrics_scores.csv` contains row-level model outputs, the three reference definitions used for evaluation, and the associated ROUGE-L and BERTScore values.
 
-Each generated definition was evaluated against three references: the original human-authored taxonomy definition, and two manually validated shorter alternative definitions generated with GPT-5.5.
+Each generated definition was evaluated against three references: the original human-authored taxonomy definition and two manually validated shorter alternative definitions generated with GPT-5.5.
 
 ROUGE-L and BERTScore were computed independently against each reference, and the final score was obtained by averaging across the three references.
 
