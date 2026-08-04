@@ -186,7 +186,7 @@ Slang-Q contains language related to queer identities and community-specific exp
 
 Reclaimed terms were retained only when sentence structure and tone clearly indicated neutral or positive in-group usage.
 
-The released resource should not be treated as a definitive or exhaustive account of queer language. Definitions and labels reflect the resources and community-oriented archives consulted during dataset construction and represent a snapshot as of 2026. Queer slang is dynamic, culturally situated, and subject to ongoing debate within the communities that use it.
+The released resource should not be treated as a definitive or exhaustive account of queer language. Definitions and labels reflect the resources and community-oriented archives consulted during dataset construction and represent a snapshot as of 2026. Queer slang is dynamic and subject to ongoing debate within the communities that use it.
 
 ## Citation Information
 
