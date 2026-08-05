@@ -4,8 +4,8 @@ This directory contains the automatic and manual evaluation data used in the pap
 
 ## Files
 
-- `metrics_scores.csv`: row-level model outputs, three reference definitions, and automatic ROUGE-L and BERTScore scores.
-- `manual_evaluation.csv`: manual annotations for 200 outputs across Claude Sonnet 4.6 and Llama 4 Scout, under the Term baseline and slang-informed Context conditions.
+- `metrics_scores.csv`: row-level model outputs, three reference definitions, and automatic [ROUGE-L](https://github.com/google-research/google-research/tree/master/rouge) and [BERTScore](https://huggingface.co/papers/1904.09675) scores.
+- `manual_evaluation.csv`: manual annotations for 200 outputs across [Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6) and [Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E), under the Term baseline and slang-informed Context conditions.
 
 ## Manual Evaluation Labels
 

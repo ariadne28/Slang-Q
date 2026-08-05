@@ -1,0 +1,1 @@
+File containing perturbations of our original taxonomy definitions used for the [Data Contamination Quiz](https://aclanthology.org/2025.tacl-1.37/). These alternatives were generated using [GPT-5.5](https://developers.openai.com/api/docs/models/gpt-5.5) and `prompts/perturbations.txt`.

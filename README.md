@@ -14,7 +14,7 @@ Slang-Q contains:
 - 1,073 term–sentence evaluation pairs;
 - the prompt templates and one-shot exemplars used in the experiments;
 - model outputs for four language models under four prompting conditions;
-- row-level ROUGE-L and BERTScore results;
+- row-level [ROUGE-L](https://github.com/google-research/google-research/tree/master/rouge) and [BERTScore](https://huggingface.co/papers/1904.09675) results;
 - manual annotations for a subset of 200 model outputs.
 
 The resource is intended to support research on community-specific language and slang.
@@ -37,7 +37,7 @@ For the manual analysis, refer to `evaluation/manual_evaluation.csv` and to the 
 
 To generate the alternative definitions used as additional references, use `prompts/alternative_definitions.txt` together with the taxonomy definitions in `data/slangq_taxonomy.tsv`.
 
-To generate sentence perturbations for the Data Contamination Quiz, use `prompts/perturbations.txt`. The corresponding one-shot exemplar is available in `prompts/shots/perturbations.tsv`.
+To generate sentence perturbations for the [Data Contamination Quiz](https://aclanthology.org/2025.tacl-1.37/), use `prompts/perturbations.txt`. The corresponding one-shot exemplar is available in `prompts/shots/perturbations.tsv`, while our model outputs are available in `model-outputs/perturbations/definitions_perturbed.csv`.
 
 ## Dataset Components
 
@@ -73,7 +73,7 @@ The taxonomy was constructed independently of the source corpus. Consequently, n
 
 `data/slangq_sentences.csv` contains the 1,024 unique user-generated sentences retained after manual validation.
 
-The examples were derived from Urban Dictionary data previously released as part of the [SLANG benchmark by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox) The original source corpus was filtered for semantic relevance and harmful or vulgar content.
+The examples were derived from [Urban Dictionary](https://www.urbandictionary.com/) data previously released as part of the [SLANG benchmark by Mei et al.](https://github.com/Meirtz/FocusOnSlang-Toolbox) The original source corpus was filtered for semantic relevance and harmful or vulgar content.
 
 
 #### Fields
@@ -133,10 +133,10 @@ The `prompts/shots/` directory contains the one-shot exemplars used with the cor
 
 The `model-outputs/` directory contains the original generations for the four evaluated models:
 
-- Claude Sonnet 4.6
-- Llama 3.3 70B
-- Llama 4 Scout
-- Qwen3 32B
+- [Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6)
+- [Llama 3.3 70B](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
+- [Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E)
+- [Qwen3 32B](https://huggingface.co/Qwen/Qwen3-32B)
 
 Each model directory contains four files:
 
@@ -153,9 +153,9 @@ The `evaluation/` directory contains automatic and manual evaluation data.
 
 ### Automatic Evaluation
 
-`evaluation/metrics_scores.csv` contains row-level model outputs, the three reference definitions used for evaluation, and the associated ROUGE-L and BERTScore values.
+`evaluation/metrics_scores.csv` contains row-level model outputs, the three reference definitions used for evaluation, and the associated [ROUGE-L](https://github.com/google-research/google-research/tree/master/rouge) and [BERTScore](https://huggingface.co/papers/1904.09675) values.
 
-Each generated definition was evaluated against three references: the original human-authored taxonomy definition and two manually validated shorter alternative definitions generated with GPT-5.5.
+Each generated definition was evaluated against three references: the original human-authored taxonomy definition and two manually validated shorter alternative definitions generated with [GPT-5.5](https://developers.openai.com/api/docs/models/gpt-5.5).
 
 ROUGE-L and BERTScore were computed independently against each reference, and the final score was obtained by averaging across the three references.
 
