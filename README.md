@@ -192,7 +192,15 @@ The released resource should not be treated as a definitive or exhaustive accoun
 If you use Slang-Q, please cite the accompanying CLiC-it 2026 paper:
 
 ```bibtex
-
+@misc{denitto2026languagemodelsknowslang,
+      title={Do Language Models Know Their Slang? Queer Slang Understanding in User-Generated Content}, 
+      author={Arianna Denitto and Beatrice Savoldi},
+      year={2026},
+      eprint={2608.04847},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2608.04847}, 
+}
 ```
 
 ## License
